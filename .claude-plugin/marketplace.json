@@ -1,12 +1,15 @@
 {
   "name": "maestro-marketplace",
-  "owner": { "name": "WanderingAstronomer" },
+  "owner": {
+    "name": "WanderingAstronomer"
+  },
   "plugins": [
     {
       "name": "maestro",
       "source": "./plugins/maestro",
-      "description": "Install guide for the Maestro system: a walkthrough for people, and a desktop-first setup for agents.",
-      "version": "0.1.0"
+      "description": "Install guide for the Maestro system: a walkthrough for people, a desktop-first setup for agents, and an intake procedure.",
+      "version": "0.2.0"
     }
-  ]
+  ],
+  "description": "The install guide for the Maestro system, as Claude Code skills."
 }
