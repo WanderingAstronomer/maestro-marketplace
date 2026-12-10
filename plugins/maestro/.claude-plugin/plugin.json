@@ -1,6 +1,6 @@
 {
   "name": "maestro",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Skills that walk people and agents through the Maestro system, whose doctrine lives at github.com/WanderingAstronomer/maestro-system.",
   "author": {
     "name": "WanderingAstronomer"
